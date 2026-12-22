@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "kelley-meka-exterior-vdw: Pure-Integer Gowers U^2/U^3 Foundations, Major-Arc Q^2 Sifting, Compact Cyclic Escapes, and 31 2WL-DRUP Exterior Polynomial van der Waerden Thresholds"
+message: "If you use the Lean 4 formalization, major-arc SOS certificates, 2WL-DRUP proofs, or zero-float verifier from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/kelley-meka-exterior-vdw"
+url: "https://github.com/ysmouhib/kelley-meka-exterior-vdw"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - van der Waerden numbers
+  - polynomial Ramsey theory
+  - Gowers uniformity norms
+  - Kelley-Meka difference convolution
+  - Fejer-Riesz sum of squares
+  - cyclic van der Waerden numbers
+  - Gallai-van der Waerden numbers
+  - DRUP proof verification
+  - Lean 4
+abstract: >-
+  Self-contained zero-float certificate archive (69 SHA-256 manifest files, 31 standalone
+  2WL-DRUP proofs totaling ~1.29M lines, 4 big-integer Kronecker Fejer-Riesz SOS certificates)
+  and Init-only Lean 4.35.0 formalization (KelleyMekaExteriorVdw2026.lean: 13,891 lines,
+  77 exported theorems, 1,340 compiled thmInfo declarations audited via Lean.collectAxioms with
+  zero Mathlib, zero sorry, zero native_decide, and zero custom axioms) shattering the
+  (k - 2)(r - 1) <= 2 quadratic pair-correlation barrier across (5,2), (6,2), (4,3), (3,4),
+  and (3,5). Establishes parametric prime-field (3, p) affine laws, sharp constant-1 pure-integer
+  Gowers U^2 -> 3-AP and U^3 -> 4-AP generalized Cauchy-Schwarz, major-arc Q^2-subprogression
+  Fejer sifting (K = 6,241 achieving eps/W_sq = 566/99999 < 1/176 << 1/18), Gauss p = 3 mod 4
+  cancellation, compact cyclic escapes on Z_7, Z_9, Z_11, Z_15, prime-field F_37 cyclic (3,4)
+  revival above W_cyc^min(3,4) = 29, exact 1D polynomial chromatic thresholds, and non-monotone
+  sparse surjective Gallai-van der Waerden thresholds.

@@ -1,0 +1,5 @@
+name = "KelleyMekaExteriorVdw"
+defaultTargets = ["KelleyMekaExteriorVdw2026"]
+
+[[lean_lib]]
+name = "KelleyMekaExteriorVdw2026"

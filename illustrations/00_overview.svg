@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111a"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#162235"/>
+      <stop offset="100%" stop-color="#101927"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: url(#bg); stroke: #22324a; stroke-width: 1.5; }
+    .hdr { fill: url(#hdr); stroke: #24354e; stroke-width: 1; }
+    .card { fill: #121c2b; stroke: #24344d; stroke-width: 1.3; }
+    .kpi { fill: #131f30; stroke: #293c59; stroke-width: 1.2; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 11.6px; fill: #94a9c4; }
+    .kpi-num { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 15px; font-weight: 700; }
+    .kpi-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #9fb3cd; }
+    .h2-gold { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f5b041; }
+    .h2-cyan { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #38bdf8; }
+    .h2-green { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #34d399; }
+    .mono { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #e2e8f0; }
+    .muted { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #8fa5c2; }
+  </style>
+  <rect class="bg" x="1" y="1" width="1118" height="418" rx="14"/>
+  <rect class="hdr" x="18" y="14" width="1084" height="60" rx="10"/>
+  <text x="36" y="39" class="title">Kelley–Meka Exterior van der Waerden Suite — Beyond (k − 2)(r − 1) ≤ 2</text>
+  <text x="36" y="59" class="subtitle">Pure-integer Gowers U^2/U^3 GCS · Major-arc Q^2 Fejer sifting (&lt; 1/176) · Compact cyclic escapes · 31 2WL-DRUP proofs · Init-only Lean 4.35.0</text>
+
+  <rect class="kpi" x="18" y="86" width="262" height="52" rx="8"/>
+  <text x="34" y="108" class="kpi-num" fill="#f5b041">77 Exported Theorems</text>
+  <text x="34" y="126" class="kpi-lbl">1,340 .thmInfo · 244 [] · 0 forbidden</text>
+
+  <rect class="kpi" x="292" y="86" width="262" height="52" rx="8"/>
+  <text x="308" y="108" class="kpi-num" fill="#38bdf8">31 2WL-DRUP Proofs</text>
+  <text x="308" y="126" class="kpi-lbl">~1.29M DRUP lines · all files &lt; 28 MB</text>
+
+  <rect class="kpi" x="566" y="86" width="262" height="52" rx="8"/>
+  <text x="582" y="108" class="kpi-num" fill="#34d399">4 Big-Int SOS Certs</text>
+  <text x="582" y="126" class="kpi-lbl">eps/W_sq = 566/99999 &lt; 1/176 &lt;&lt; 1/18</text>
+
+  <rect class="kpi" x="840" y="86" width="262" height="52" rx="8"/>
+  <text x="856" y="108" class="kpi-num" fill="#c084fc">69 Manifest Files</text>
+  <text x="856" y="126" class="kpi-lbl">Zero floats · zero '/' · AST-audited</text>
+
+  <rect class="card" x="18" y="152" width="352" height="248" rx="10"/>
+  <rect x="18" y="152" width="352" height="4" rx="2" fill="#f5b041"/>
+  <text x="34" y="178" class="h2-gold">1. Gowers U^2/U^3 &amp; Major-Arc Sifting</text>
+  <text x="34" y="202" class="mono">• Universal (3, p) law for all primes p&gt;=2</text>
+  <text x="34" y="222" class="mono">• Sharp const-1 U^2-&gt;3AP &amp; U^3-&gt;4AP GCS</text>
+  <text x="34" y="242" class="mono">• Gauss p = 3 mod 4 cosine cancellation</text>
+  <text x="34" y="262" class="mono">• R_{n^2}(2) &lt;= 221,846 (17.3x tighter)</text>
+  <text x="34" y="282" class="mono">• H_{n^2}(2,2) &lt;= 221,871 (82.9x tighter)</text>
+  <text x="34" y="302" class="mono">• K=6,241 major-arc SOS: 566/99999 &lt; 1/176</text>
+  <text x="34" y="322" class="mono">• Euler 4-clique min-span 485,809 (18-bkt)</text>
+  <text x="34" y="352" class="muted">Formalizes Q^2 density increment, C_5 2/5</text>
+  <text x="34" y="370" class="muted">cap &amp; T-round termination inside Lean 4.</text>
+
+  <rect class="card" x="384" y="152" width="352" height="248" rx="10"/>
+  <rect x="384" y="152" width="352" height="4" rx="2" fill="#38bdf8"/>
+  <text x="400" y="178" class="h2-cyan">2. Compact Cyclic Escapes &amp; Revivals</text>
+  <text x="400" y="202" class="mono">• (5,2) Z_15: -1/15 &amp; {1,4} -1/95 dual</text>
+  <text x="400" y="222" class="mono">• (6,2): U^{2,2} +1/17 vs skew -13/1803</text>
+  <text x="400" y="242" class="mono">• (3,4) Z_7: Fano +1/21 vs Klein-4 -1/63</text>
+  <text x="400" y="262" class="mono">• (4,3) Z_9: synergistic -7/1126 escape</text>
+  <text x="400" y="282" class="mono">• (4,3) Z_11: pure PottsProd -10/737</text>
+  <text x="400" y="302" class="mono">• W_cyc^min(3,4) = 29 vs prime F_37 SAT!</text>
+  <text x="400" y="322" class="mono">• W_cyc^min(5,2)=17 · W_c(3,3)=25 · (4,2)=34</text>
+  <text x="400" y="352" class="muted">Prime F_37 revival refutes composite-only</text>
+  <text x="400" y="370" class="muted">cyclic revival heuristics (consistent w/ 75).</text>
+
+  <rect class="card" x="750" y="152" width="352" height="248" rx="10"/>
+  <rect x="750" y="152" width="352" height="4" rx="2" fill="#34d399"/>
+  <text x="766" y="178" class="h2-green">3. Exact Polynomial &amp; Gallai Thresholds</text>
+  <text x="766" y="202" class="mono">• R_D(3) &lt;= 101, 163, 197, 437 (Lean 4)</text>
+  <text x="766" y="222" class="mono">• H_D(2,3) &lt;= 828, 957, 984, 5,074</text>
+  <text x="766" y="242" class="mono">• ExtHilb5_D(2) = 18, 24, 34, 42 (DRUP)</text>
+  <text x="766" y="262" class="mono">• ExtPar5_D(2) = 11, 19 · T_{n^2}(2) = 685</text>
+  <text x="766" y="282" class="mono">• W_{a^2+b^2}(2,3..4)=10,11 (Lean 0&lt;d)</text>
+  <text x="766" y="302" class="mono">• W_{a^2+3b^2}=W_{P-1}(2,3..4)=7,17</text>
+  <text x="766" y="322" class="mono">• GR_{n^2}(3,4)=57 &gt; 51=GR_{n^2}(3,5)</text>
+  <text x="766" y="352" class="muted">All 31 CNFs independently reconstructed</text>
+  <text x="766" y="370" class="muted">from definitions before 2WL-DRUP replay.</text>
+</svg>

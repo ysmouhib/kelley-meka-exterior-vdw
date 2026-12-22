@@ -1,0 +1,37 @@
+{
+  "title": "kelley-meka-exterior-vdw: Pure-Integer Gowers U^2/U^3 Foundations, Major-Arc Q^2 Sifting, Compact Cyclic Escapes, and 31 2WL-DRUP Exterior Polynomial van der Waerden Thresholds (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Self-contained zero-float verification archive and <code>Init</code>-only Lean 4.35.0 formalization (<code>KelleyMekaExteriorVdw2026.lean</code>: 13,891 lines, 77 exported theorems, 1,340 compiled <code>.thmInfo</code> declarations audited via <code>Lean.collectAxioms</code> with zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>, and zero custom axioms) shattering the <code>(k - 2)(r - 1) &le; 2</code> exterior quadratic pair-correlation barrier in polynomial and cyclic van der Waerden theory.</p><ul><li><strong>Gowers <code>U^2</code>/<code>U^3</code> Foundations &amp; Universal Affine Laws:</strong> Pointwise exact <code>-1</code> affine-group identities across <code>(5,2)</code>, <code>(4,3)</code>, <code>(3,4)</code>, and all primes <code>(3,p)</code>; sharp constant-1 pure-integer Gowers <code>U^2</code> (3-AP) and <code>U^3</code> (4-AP) generalized Cauchy–Schwarz; global Potts-product parallelogram SOS; and <code>(6,2)</code> <code>U^{2,2}</code> (<code>+1/17</code>) vs skew-degree-4 (<code>-13/1803</code>) separation.</li><li><strong>Major-Arc <code>Q^2</code>-Subprogression Fej&eacute;r Sifting &amp; Pure Squares:</strong> Degree-<code>14,161</code> SOS tightening <code>R_{n^2}(2) &le; 221,846</code> (<code>17.3&times;</code>) and <code>H_{n^2}(2,2) &le; 221,871</code> (<code>82.9&times;</code>); degree-<code>6,241</code> major-arc <code>Q^2</code>-sifting SOS certifying <code>&epsilon;/W_{sq} = 566/99999 &lt; 1/176 &ll; 1/18</code> disjoint from Euler's pure-square 4-clique (minimum-span <code>485,809</code>); Gauss <code>p &equiv; 3 (mod 4)</code> even-sum cancellation; <code>C_5</code> cap <code>&le; 2/5</code>; and <code>T</code>-round termination formalized in Lean 4.</li><li><strong>Compact Cyclic Escapes, Prime <code>F_{37}</code> Revival &amp; 31 2WL-DRUP Thresholds:</strong> Boundary-free cyclic minimax dual escapes on <code>Z_{15}</code> (<code>-1/15</code>, <code>-1/95</code>), <code>Z_7</code> (<code>-1/63</code>), <code>Z_9</code> (<code>-7/1126</code>), and <code>Z_{11}</code> (<code>-10/737</code>); exact <code>W_{cyc}^{min}(3,4) = 29</code> with prime-field <code>F_{37}</code> revival (consistent with <code>W_c(3,4) = 75</code> in companion <code>vdw-exact-research</code>); complete <code>ExtHilb5_D(2) = {18, 24, 34, 42}</code>; pure-kernel 1D chromatic closures; and sparse surjective Gallai color inversions (<code>GR_{n^2}(3,4)=57 &gt; 51=GR_{n^2}(3,5)</code>).</li></ul>",
+  "creators": [
+    {
+      "name": "Mouhib, Younes",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "van der Waerden numbers",
+    "polynomial Ramsey theory",
+    "Gowers uniformity norms",
+    "Kelley-Meka",
+    "Fejer-Riesz SOS",
+    "cyclic van der Waerden",
+    "DRUP proof verification",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25449355",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24861906",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-22"
+}
