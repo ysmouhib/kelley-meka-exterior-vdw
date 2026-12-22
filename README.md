@@ -4,6 +4,7 @@
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean-toolchain)
 [![Verifier](https://img.shields.io/badge/verifier-Python%203.11%2B%20stdlib%20zero--float-brightgreen.svg)](verify_all.py)
 [![Manifest](https://img.shields.io/badge/manifest-69%20SHA--256%20files-007ec6.svg)](manifest.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25538918-007ec6.svg)](https://doi.org/10.5281/zenodo.25538918)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Author:** Younes Mouhib (Independent Researcher · `ysmouhib@gmail.com`)  
@@ -115,4 +116,4 @@ See [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md) for the complete dependency graph a
 - **Kelley–Meka, Gowers Uniformity & Polynomial Szemerédi:** Builds on Gowers (1998, 2001), Wolf (2010), Saad & Wolf (2017), Prendiville (2017), Peluse (2020), Kelley & Meka (2023), Kravitz, Kuca, & Leng (`arXiv:2407.08637`), and Leng & Milićević (`arXiv:2612.23392`).
 - **Classical Pure-Square 4-Clique & 1D Polynomial Chromatic Thresholds:** Euler's pure-square 4-clique `[0, 23409, 34225, 485809]` traces to Mengoli (1672) / Euler (1770; OEIS A389147). $W_{\{n^2\}}(2, 4) = 58$ was first determined via parallel SAT solving by Canakci, Christenson, Fleischman, Gasarch, McNabb, & Smolyak (`arXiv:2312.01159`; see also Kumthekar, Gasarch, Regli, & Whitehouse `arXiv:2611.14913`).
 - **Cyclic & Surjective Gallai–vdW Context:** Builds on Burkert & Johnson (2011), Liber (`arXiv:2509.07926`), Irawan (`arXiv:2509.14595`, who determined $W_c(4, 2) = 34$), Mao, Ozeki, Robertson, & Wang (2023), Si (`arXiv:2610.30711`), and our companion archive [`vdw-exact-research`](https://github.com/ysmouhib/vdw-exact-research) (`W_c(3, 4) = 75`, `W_c(5, 2) = 177`, `W_c(3, 3) = 25`), providing here the first standalone `2WL-DRUP` proof for `Z_{25}` and pure-kernel Lean 4 proofs for `Z_{11}/Z_{24}` and `Z_{13}/Z_{33}` alongside newly determined $W_{\mathrm{cyc}}^{\min}(3, 4) = 29$ (with prime $\mathbb{F}_{37}$ revival) and $W_{\mathrm{cyc}}^{\min}(5, 2) = 17$.
-- **License & Citation:** Released under the [MIT License](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+- **License & Citation:** Released under the [MIT License](LICENSE). Zenodo Concept DOI: [`10.5281/zenodo.25538918`](https://doi.org/10.5281/zenodo.25538918) (`v1.0.0` DOI: [`10.5281/zenodo.25538919`](https://doi.org/10.5281/zenodo.25538919)). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
